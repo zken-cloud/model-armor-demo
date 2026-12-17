@@ -286,7 +286,7 @@ generation_config = types.GenerateContentConfig(
 )
 
 foundation_models = [
-    {"name": "gemini-3.8-flash", "provider": "Google", "location": "global", "display_name": "gemini-3.8-flash"},
+    {"name": "gemini-4-hydrogen", "provider": "Google", "location": "global", "display_name": "gemini-4-hydrogen"},
     # Returns images, so a response template can be exercised on image output.
     {"name": "gemini-3.1-flash-image", "provider": "Google", "location": "global",
      "display_name": "gemini-3.1-flash-image (image output)", "image_output": True},
